@@ -5,6 +5,25 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## v1.22 - 2026-12-18
+
+### Fixed
+
+- Added missing door and trapdoor tags, including iron variants, so Minecraft and Create Fly recognize more Copycat doors correctly.
+- Prevented crashes when Copycat Bytes and Byte Panels encounter an unknown part.
+- Kept unknown material lookups from adding invalid faces to multi-material blocks, including Boards rotated on contraptions.
+
+### Changed
+
+- All five Fabric builds are now stable and fully supported, including Minecraft 1.21.10, 1.21.11, and 26.3.
+
+## v1.21 - 2026-12-16
+
+### Fixed
+
+- Prevented a lighting worker crash during rapid block changes by keeping copied light levels separate from the chunk's live block entities (#21).
+- Fixed a Minecraft 26.3 crash when disassembling a train or contraption carrying a Copycat Half Panel (#22).
+
 ## v1.20 - 2026-12-08
 
 ### Fixed
